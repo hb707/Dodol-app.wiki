@@ -1,3 +1,10 @@
+# 💫 Team
+- <a href='https://github.com/hb707/Dodol-app/wiki/업무-분담'>🛠 업무 분담</a> <br>
+- <a href='https://github.com/hb707/Dodol-app/wiki/Tech-Stack'>🛠 Tech Stack</a> <br>
+- <a href='https://github.com/hb707/Dodol-app/wiki/DB-Schema'>📑 DB Schema</a> <br>
+- <a href='https://github.com/hb707/Dodol-app/wiki/Coding-Convention'>💬 Coding Convention</a> <br>
+- <a href='https://github.com/hb707/Dodol-app/wiki/Commit-&-PR-Convention'>💬 Commit & PR Convention</a> <br>
+
 # ✏️ Log
 <details>
 <summary>Week1</summary>
@@ -18,7 +25,7 @@
 </details>
 
 <details>
-<summary>Week2</summary>
+<summary>Week3</summary>
 <div markdown="1"> 
 - <a href='https://github.com/hb707/Dodol-app/wiki/0530-(월)'>0530 (월)</a><br>
 - <a href='https://github.com/hb707/Dodol-app/wiki/0531-(화)'>0531 (화)</a><br>
