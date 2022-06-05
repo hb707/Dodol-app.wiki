@@ -1,4 +1,4 @@
-# (05/23 ~ 05/29) 스터디 주간 : Typescript 및 React Native 학습
+# (05/16 ~ 05/22) 스터디 주간 : Typescript 및 React Native 학습
 
 동훈
 
