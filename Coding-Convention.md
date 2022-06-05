@@ -1,5 +1,5 @@
 # Lint Rule
-###  eslint-config-airbnb-typescript + husky 적용
+###  eslint-config-airbnb-typescript + prettier + husky 적용
 - 객체 마지막 프로퍼티 쉼표
 - 들여쓰기 2칸
 - 식의 끝에는 세미콜론 필수
