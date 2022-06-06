@@ -1,6 +1,7 @@
 # (05/16 ~ 05/22) 스터디 주간 : Typescript 및 React Native 학습
 
 동훈
+- https://github.com/green-kong/Typescript
 
 지현
 - https://yellow-w.tistory.com/
